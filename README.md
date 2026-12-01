@@ -130,15 +130,6 @@ A real estate website demonstration project showcasing frontend development and 
 
 ---
 
-## 📈 Contribution Graph
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=bunjam1718&theme=tokyo-night&hide_border=true&area=true" width="100%"/>
-
-</div>
-
----
 
 ## 🐍 Contribution Snake
 
@@ -150,17 +141,25 @@ A real estate website demonstration project showcasing frontend development and 
 
 ---
 
+
 ## 🌐 Connect With Me
 
 <div align="center">
 
 <a href="https://github.com/bunjam1718">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<a href="https://www.instagram.com/YOUR_USERNAME/">
+<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+</a>
+
+<a href="https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME/">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 
 </div>
 
----
 
 <div align="center">
 
@@ -170,7 +169,7 @@ A real estate website demonstration project showcasing frontend development and 
 
 <br/>
 
-*Building the future with Electronics, AI & Code.*
+*Building the future with Electronics *
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00E5FF,100:301060&height=100&section=footer"/>
 
