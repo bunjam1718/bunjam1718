@@ -15,7 +15,7 @@
 
 <div align="center">
 
-# 👋 Hey, I'm Bunjam
+#  Hey, I'm Bunjam("Mithiiren 33")
 
 ### 🤖 Generative AI Enthusiast | 💻 Frontend Developer
 
@@ -27,12 +27,12 @@
 
 ## 🚀 About Me
 
-- 🤖 Exploring the world of **Generative AI**
-- 💻 Interested in **Frontend Development**
-- 🌐 Building creative websites and digital experiences
-- 🎨 Passionate about modern UI and design
-- 📚 Learning new technologies every day
-- ⚡ Always curious. Always building. Always improving.
+-  Exploring the world of **Generative AI**
+-  Interested in **Frontend Development**
+-  Building creative websites and digital experiences
+-  Passionate about modern UI and design
+-  Learning new technologies every day
+-  Always curious. Always building. Always improving.
 
 ---
 
