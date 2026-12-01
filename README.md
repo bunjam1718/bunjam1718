@@ -1,17 +1,16 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=2500&pause=1000&color=00F7FF&center=true&vCenter=true&width=850&lines=Electronics+%26+Computer+Engineer;Generative+AI+Developer;Frontend+Developer;Building+AI-Powered+Experiences" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=2500&pause=1000&color=00F7FF&center=true&vCenter=true&width=850&lines=Electronics+%26+Computer+Engineer;Generative+AI+Developer;Frontend+Developer;HTML+%26+CSS+Developer;Building+AI-Powered+Experiences" />
 
-# Hey, I'm bunjam(MITHIIREN) 
+# Hey, I'm Bunjam ("Mithiiren 33")
 
 ### ⚡ Electronics & Computer Engineer | 🤖 Generative AI Developer | 🎨 Frontend Developer
 
-<p>
-  <img src="https://img.shields.io/badge/AI-Generative_AI-8A2BE2?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Frontend-Web_Development-00C7B7?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Electronics-Engineering-blue?style=for-the-badge"/>
-</p>
+<img src="https://img.shields.io/badge/Generative_AI-Developer-8A2BE2?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Frontend-Developer-00C7B7?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/HTML5-Developer-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
+<img src="https://img.shields.io/badge/CSS3-Styling-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
 
 </div>
 
@@ -20,21 +19,23 @@
 ## 👨‍💻 About Me
 
 -  Electronics and Computer Engineering student
--  Interested in Generative AI and intelligent applications
+-  Interested in Generative AI and AI-powered applications
 -  Passionate about Frontend Development and UI design
--  Exploring the intersection of Electronics, AI and Software
--  Building creative projects and turning ideas into reality
--  Always learning, experimenting and improving my skills
+-  Building websites using HTML, CSS and JavaScript
+-  Exploring Electronics, AI and Software Development
+-  Turning creative ideas into real-world projects
+-  Always learning, building and improving
 
 ---
 
-## ⚡ What I'm Interested In
+## ⚡ Areas of Interest
 
--  Generative AI & AI-powered applications
--  Frontend Development & UI/UX
--  Web technologies & software development
--  Electronics & embedded systems
--  Intelligent systems & innovation
+-  Generative AI & Artificial Intelligence
+-  Frontend Development
+-  HTML, CSS & Web Design
+-  JavaScript & Interactive Websites
+-  Electronics & Embedded Systems
+-  Intelligent Systems & Innovation
 
 ---
 
@@ -42,26 +43,32 @@
 
 ### 💻 Programming Languages
 
-<p>
+<p align="center">
 <img src="https://skillicons.dev/icons?i=c,cpp,python,js" />
 </p>
 
 ### 🌐 Frontend Development
 
-<p>
+<p align="center">
 <img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap" />
 </p>
 
-### 🤖 AI & Machine Learning
+### 🤖 Generative AI & Machine Learning
 
-<p>
+<p align="center">
 <img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch" />
+</p>
+
+### ⚡ Electronics & Embedded Systems
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=arduino" />
 </p>
 
 ### 🔧 Tools & Platforms
 
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,arduino" />
+<p align="center">
+<img src="https://skillicons.dev/icons?i=git,github,vscode" />
 </p>
 
 ---
@@ -69,17 +76,17 @@
 ## 🚀 Featured Projects
 
 ### 🩺 Acudrop – VMedithon Hackathon
-A hackathon project developed as part of the VMedithon HackMakers Rising challenge.
+A hackathon project developed for the VMedithon HackMakers Rising challenge.
 
 ### 🥤 Fizoo Drink
-A frontend development project focused on creating a web experience.
+A web development project built with a focus on frontend design and styling.
 
 ### 🏠 Real Estate Demo
-A real estate website demonstration project exploring frontend design and web development.
+A real estate website demo exploring web design and frontend development.
 
 ---
 
-## 📊 GitHub Statistics
+## 📊 GitHub Stats
 
 <div align="center">
 
@@ -93,7 +100,7 @@ A real estate website demonstration project exploring frontend design and web de
 
 ---
 
-## 🔥 Contribution Streak
+## 🔥 GitHub Streak
 
 <div align="center">
 
