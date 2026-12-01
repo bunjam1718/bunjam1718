@@ -107,6 +107,13 @@ A real estate website demo exploring web design and frontend development.
 <img src="https://streak-stats.demolab.com?user=bunjam1718&theme=tokyonight&hide_border=true" />
 
 </div>
+---
+
+## 🐍 Contribution Snake
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/bunjam1718/bunjam1718/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" />
+</div>
 
 ---
 
