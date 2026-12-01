@@ -3,7 +3,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:001B3A,100:007BFF&height=230&section=header&text=BUNJAM&fontSize=55&fontColor=FFFFFF&fontAlignY=38&desc=GENERATIVE%20AI%20%7C%20FRONTEND%20DEVELOPER&descSize=19&descAlignY=63" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00BFFF&center=true&vCenter=true&width=650&lines=Hey+there%2C+Welcome+to+my+Profile;Generative+AI+Enthusiast;Frontend+Developer;Building+Creative+Digital+Experiences;Dream+Big+%7C+Code+Bigger" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00BFFF&center=true&vCenter=true&width=650&lines=Hey+there%2C+Welcome+to+bunjam1718+Profile;Generative+AI+Enthusiast;Frontend+Developer;Building+Creative+Digital+Experiences;Dream+Big+%7C+Code+Bigger" />
 
 <br/>
 
