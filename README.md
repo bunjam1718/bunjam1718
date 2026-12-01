@@ -86,8 +86,6 @@ A real estate website demo exploring web design and frontend development.
 
 ---
 
-## 📊 GitHub Stats
-
 
 ## 📊 GitHub Stats
 
@@ -119,8 +117,6 @@ A real estate website demo exploring web design and frontend development.
 </div>
 
 ---
-
-## 🌐 Connect With Me
 
 
 ## 🌐 Connect With Me
